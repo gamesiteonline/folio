@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Mara Ellison — Design engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 2791,
+      "bodyTextHash": "37fc71399f34fb7abbd9c2768d15bab51de505b9cfc8d82ca6c4e2c3c456ede5",
+      "bodyTextPrefix": "Skip to work Mara Ellison Work About Skills Contact Lisbon · Ind",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Mara Ellison — Design engineer",
+      "hasCanvas": false,
+      "bodyTextLen": 2770,
+      "bodyTextHash": "ffd58ef48c54800dc4f58c934b3721ac17687eecba89ac9fbb506eed13dbdefd",
+      "bodyTextPrefix": "Skip to work Mara Ellison Menu Lisbon · Independent practice Mar",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
